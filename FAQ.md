@@ -39,12 +39,8 @@ installOpenVPN
 4.  If you are trying this inside an OpenVZ container then make sure host's `tun` device is accessible by the container (see [VPN via the TUN/TAP device](https://openvz.org/VPN_via_the_TUN/TAP_device)).
 5.  If you can connect to VPN but cannot access Internet then there is most probably a problem with the iptables rules. Try enabling all necessary iptables modules and reinstalling OpenVPN via the script (see [Enabling Iptables Modules for a VPS](http://www.webhostrepo.com/blog/enable-iptables-modules-for-a-vps) if you are running this inside a virtualized environment)
 
-### 8. How do I upgrade or downgrade my rTorrent?
-Use the internal command `installRTorrent <rTorrent version>`. Examples:
-```
-installRTorrent 0.9.2
-installRTorrent 0.9.3
-```
+### 8. My autodl-trackers version looks old. What to do dude?
+After first install and regularly update trackers-list from autodl tab on rutorrent. Any updates from devs will get updated here and they frequently update their auto-dl tracker list.
 
 ### 9. How do I remove password protection from apache document root (/var/www/)?
 Open file /etc/apache2/sites-available/default and change from 
@@ -68,7 +64,7 @@ To
   </Directory>
 ```
 
-You wich basically removes all Auth lines from it. Note that you'll have to do this change twice in the same file, in sections `<VirtualHost *:80>` and `<VirtualHost *:443>`.
+This basically removes all Auth lines from it. Note that you'll have to do this change twice in the same file, in sections `<VirtualHost *:80>` and `<VirtualHost *:443>`.
 
 ### 10. How do I update SABnzbd?
 SABnzbd is not installed from a package. I had a lot of problems with the "package" version of it, so I decided to install from sources. Check the installation script file `/etc/seedbox-from-scratch/installSABnzbd` and use it to install a newer version.
@@ -93,13 +89,13 @@ You will not be able to SSH to your box using root account, but you can SSH to y
 sudo su -
 ```
 
-This is a security mesure and I will not change that.
+This is a security measure and I will not change that.
 
-### 14. I don't care about security, so how do I reenable root SSH access to the box after running this script?
+### 14. Fuck you , I don't care about security, how do I re-enable root SSH access to the box after running this effing script?
 
 Edit sshd_config file:
 ```
-nano /etc/ssh/sshd_config
+sudo nano /etc/ssh/sshd_config
 ```
 
 Change
@@ -149,6 +145,11 @@ You can run this script on Debian based distributions, here is a list of some te
         <td></td>
     </tr>
     <tr>
+        <td>Debian 8.x</td>
+        <td>NO</td>
+        <td></td>
+    </tr>
+    <tr>
         <td>Ubuntu 10.04</td>
         <td>NO</td>
         <td>Installation is broken</td>
@@ -173,6 +174,21 @@ You can run this script on Debian based distributions, here is a list of some te
         <td>NO</td>
         <td>Will work, but you'll have some glitches</td>
     </tr>
+    <tr>
+        <td>Debian 14.04</td>
+        <td>NO</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Debian 14.10</td>
+        <td>NO</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Debian 15.04</td>
+        <td>NO</td>
+        <td></td>
+    </tr>
 </table>
 
 ### 18. ruTorrent interface is giving me this error "No connection to rTorrent. Check if it is really running. Check $scgi_port and $scgi_host settings in config.php and scgi_port in rTorrent configuration file.", what can I do to solve it?
@@ -196,14 +212,14 @@ b) **rTorrent port is not configured as it should**. In this case you can try tw
 **FIRST METHOD**
 
 1. Find the value for your **scgi** port at:
-`http://xxxxxxxxx.kimsufi.com/seedboxInfo.php`
+`http://xxxxxxxxx.kimsufi.com/SBinfo.txt`
 
 2. Edit this config.php using nano:
 ```
 sudo nano /var/www/rutorrent/conf/users/<username>/config.php
 ```
 
-3. Change the value for the line "$scgi_port" to what you found at seedboxinfo.php
+3. Change the value for the line "$scgi_port" to what you found at SBinfo.txt
 
 4. Hit CTRL+F5 on your browser to completely reload your page
 
