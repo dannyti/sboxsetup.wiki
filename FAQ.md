@@ -137,16 +137,16 @@ You can run this script on Debian based distributions, here is a list of some te
     <tr>
         <td><b>Debian 6.x</b></td>
         <td>YES</td>
-        <td>Exaustively tested</td>
+        <td>/td>
     </tr>
     <tr>
         <td>Debian 7.x</td>
-        <td>NO</td>
+        <td>YES</td>
         <td></td>
     </tr>
     <tr>
         <td>Debian 8.x</td>
-        <td>NO</td>
+        <td>YES</td>
         <td></td>
     </tr>
     <tr>
@@ -167,26 +167,26 @@ You can run this script on Debian based distributions, here is a list of some te
     <tr>
         <td><b>Ubuntu 12.04</b></td>
         <td>YES</td>
-        <td>Exaustively tested</td>
+        <td></td>
     </tr>
     <tr>
         <td>Ubuntu 12.10</td>
-        <td>NO</td>
-        <td>Will work, but you'll have some glitches</td>
+        <td>YES</td>
+        <td></td>
     </tr>
     <tr>
         <td>Debian 14.04</td>
-        <td>NO</td>
+        <td>YES</td>
         <td></td>
     </tr>
     <tr>
         <td>Debian 14.10</td>
-        <td>NO</td>
+        <td>YES</td>
         <td></td>
     </tr>
     <tr>
         <td>Debian 15.04</td>
-        <td>NO</td>
+        <td>YES</td>
         <td></td>
     </tr>
 </table>
