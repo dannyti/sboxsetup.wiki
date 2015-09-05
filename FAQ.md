@@ -175,17 +175,17 @@ You can run this script on Debian based distributions, here is a list of some te
         <td></td>
     </tr>
     <tr>
-        <td>Debian 14.04</td>
+        <td>Ubuntu 14.04</td>
         <td>YES</td>
         <td></td>
     </tr>
     <tr>
-        <td>Debian 14.10</td>
+        <td>Ubuntu 14.10</td>
         <td>YES</td>
         <td></td>
     </tr>
     <tr>
-        <td>Debian 15.04</td>
+        <td>Ubuntu 15.04</td>
         <td>YES</td>
         <td></td>
     </tr>
