@@ -314,20 +314,16 @@ A lot of things can cause this, but mainly you have to be sure that:
 
 1.  You are using the right port (default is 21201) to connect to your FTP server.
 
-2.  You have SSL (Auth TLS explicit) enabled in your FTP client. By default all comunications on vsftpd are encrypted. 
+2.  You have SSL (Auth TLS explicit) enabled in your FTP client. By default all communications on vsftpd are encrypted. 
 
 Also read FAQs 3, 19 and 20.
 
 ### 23. How do I run this script as root?
-If you don't know how to to be root you better not installing this script, you need a certain knowlegde of Linux to use it and you better install it on a 'clean box', because it will install a lot of packages and do a lot of configurations that can, sometimes, break your box. It doesn't break Kimsufi boxes, but a lot of people try this script on non-Kimsufis and you could be one of them.
+If you don't know how to to be root you better be not installing this script, you need a certain knowledge of Linux to use it and you install it on a 'clean box', because it will install a lot of packages and do a lot of configurations that can, sometimes, break your box.
 
 But... there are some ways of doing this:
 
-1.  Log using your root user into SSH and run the script.
-
-2.  Log using any user and execute `sudo su -` to become root and then run the script.
-
-3.  Use sudo to run the script: `sudo bash seedbox-from-scratch.sh`
+--> Login using your root user into SSH and run the script.
 
 ### 24. How can I use FTP to make changes to /var/www/rutorrent files?
 First, put yourself in the www-data group:
