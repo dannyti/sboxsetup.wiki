@@ -6,13 +6,13 @@ FILE /home/user/.rtorrent.rc
 ```
 #Global upload and download rate in KiB. "0" for unlimited.
 download_rate = 0
-upload_rate = 75
+upload_rate = 0
  
 #Default directory to save the downloaded torrents.
-directory = /home/user/media/
+directory = /home/user/downloads/manual
  
 #Default session directory. When restarting rtorrent, the torrents from this directory will be restarted.
-session = /home/wim/media/session
+session = /home/user/downloads/.session
 ```
 
 ## Watching a Directory
@@ -20,12 +20,12 @@ You can configure rTorrent to watch one or more directories for new torrent file
 You can also set a download directory for each watch directory (rather than downloading to the default download directory).
 ```
 #A watch directory downloading to the default location
-schedule = watch_directory_3,5,300,load_start=/home/user/media/watch/*.torrent
+schedule = watch_directory_3,5,300,load_start=/home/user/downloads/watch/*.torrent
  
 #Watch directories with customized download directories
-schedule = watch_directory_1,5,60,"load_start=/home/user/media/watch_series/*.torrent,d.set_directory=/home/user/media/series"
-schedule = watch_directory_2,5,5,"load_start=/home/wim/media/watch_music/*.torrent,d.set_directory=/home/user/media/music"
-schedule = watch_directory_3,5,300,"load_start=/home/user/media/watch_movies/*.torrent,d.set_directory=/home/user/media/movies"
+schedule = watch_directory_1,5,60,"load_start=/home/user/downloads/watch_series/*.torrent,d.set_directory=/home/user/downloads/series"
+schedule = watch_directory_2,5,5,"load_start=/home/wim/downloads/watch_music/*.torrent,d.set_directory=/home/user/downloads/music"
+schedule = watch_directory_3,5,300,"load_start=/home/user/downloads/watch_movies/*.torrent,d.set_directory=/home/user/downloads/movies"
  
 #Restart torrents that have been copied back and stop those that have been deleted
 schedule = tied_directory,1,30,start_tied=
@@ -64,13 +64,12 @@ Add a certificate (if the domain was mytracker.net and the port was 443):
 ```
 openssl s_client -connect mytracker.net:443 </dev/null 2>/dev/null | sed -n '/BEGIN CERTIFICATE/,/END CERTIFICATE/p' >> /etc/ssl/certs/ca-certificates.crt
 ```
-
 You need to re-hash after adding a certificate:
-````
+```
 c_rehash
 ```
-Try with curl:
+Now, Try with curl:
 ```
-curl https://mytracker.net:443`
+curl https://mytracker.net:443
 ```
 You should not get a warning regarding the self-signed certificate.
