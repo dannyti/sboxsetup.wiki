@@ -1,5 +1,10 @@
 The RTorrent configuration is stored in the user's ~/.rtorrent.rc. A lot can be configured, for this reason, the configuration is divided in sections.
-Basics
+
+`Basics`
+# Basics
+## Basics
+### Basics
+> Basics
 
 These options are pretty straightforward:
 FILE /home/user/.rtorrent.rc
