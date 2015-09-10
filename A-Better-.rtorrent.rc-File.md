@@ -1,5 +1,13 @@
 The RTorrent configuration is stored in the user's ~/.rtorrent.rc.
 
+```
+# First, enable the default ratio group, which controls all loaded torrents. Set the limits for the group next.
+ratio.enable=
+ratio.min.set=200
+ratio.max.set=300
+ratio.upload.set=20M
+```
+
 ```ruby
   def foo
     puts 'bar'
