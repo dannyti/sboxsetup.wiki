@@ -1,7 +1,6 @@
 The RTorrent configuration is stored in the user's ~/.rtorrent.rc.
 
 ## Basics
-
 These options are pretty straightforward:
 FILE /home/user/.rtorrent.rc
 ```
@@ -9,38 +8,36 @@ FILE /home/user/.rtorrent.rc
 download_rate = 0
 upload_rate = 75
  
-## Default directory to save the downloaded torrents.
+#Default directory to save the downloaded torrents.
 directory = /home/user/media/
  
-## Default session directory. When restarting rtorrent, the torrents from this directory will be restarted.
+#Default session directory. When restarting rtorrent, the torrents from this directory will be restarted.
 session = /home/wim/media/session
 ```
 
 ## Watching a Directory
-### You can configure rTorrent to watch one or more directories for new torrent files and queue them automatically. 
-
-###You can also set a download directory for each watch directory (rather than downloading to the default download directory).
+You can configure rTorrent to watch one or more directories for new torrent files and queue them automatically. 
+You can also set a download directory for each watch directory (rather than downloading to the default download directory).
 ```
-## A watch directory downloading to the default location
+#A watch directory downloading to the default location
 schedule = watch_directory_3,5,300,load_start=/home/user/media/watch/*.torrent
  
-## Watch directories with customized download directories
+#Watch directories with customized download directories
 schedule = watch_directory_1,5,60,"load_start=/home/user/media/watch_series/*.torrent,d.set_directory=/home/user/media/series"
 schedule = watch_directory_2,5,5,"load_start=/home/wim/media/watch_music/*.torrent,d.set_directory=/home/user/media/music"
 schedule = watch_directory_3,5,300,"load_start=/home/user/media/watch_movies/*.torrent,d.set_directory=/home/user/media/movies"
  
-## Restart torrents that have been copied back and stop those that have been deleted
+#Restart torrents that have been copied back and stop those that have been deleted
 schedule = tied_directory,1,30,start_tied=
 schedule = untied_directory,1,30,close_untied=
  
-###Close torrents when diskspace is low.
+#Close torrents when diskspace is low.
 schedule = low_diskspace,5,60,close_low_diskspace=2000M
 ```
 
-### Several commands can be scheduled to run depending on two values, start and interval. 
-### The command in question is called every interval, beginning at start. 
-### The values can be seconds or a time format.
-
+## Running Command 
+Several commands can be scheduled to run depending on two values, start and interval. 
+The command in question is called every interval, beginning at start. The values can be seconds or a time format.
 ```
 # Execute command after 5 seconds and again every 5 minutes
 schedule = some_command,5,300,foo
@@ -51,9 +48,7 @@ default
 ```
 
 ## Ratio Handling
-
 You can control seed time by making it dependent on each torrent's ratio. Each torrent is seeded for a minimum of min.set percent. if a total of upload.set has been uploaded. If upload.set is not reached, it will seed a maximum of max.set percent. Read the wiki on the libtorrent site for different ratio groups.
-
 ```
 # First, enable the default ratio group, which controls all loaded torrents. Set the limits for the group next.
 ratio.enable=
@@ -63,7 +58,6 @@ ratio.upload.set=20M
 ```
 
 ## Adding a self-signed certificate
-
 Some trackers use SSL certificates, however most are not signed for various reasons. rTorrent uses the database located in /etc/ssl/certs/ca-certificates.crt. You also may want to use HTTPS because some ISPs (like Comcast) perform bandwidth shaping, effectively slowing down BitTorrent (regardless of whether your use is legitimate).
 
 Add a certificate (if the domain was mytracker.net and the port was 443):
