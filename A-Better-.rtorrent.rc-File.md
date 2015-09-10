@@ -17,11 +17,10 @@ session = /home/wim/media/session
 ```
 
 ## Watching a Directory
+### You can configure rTorrent to watch one or more directories for new torrent files and queue them automatically. 
 
+###You can also set a download directory for each watch directory (rather than downloading to the default download directory).
 ```
-# You can configure rTorrent to watch one or more directories for new torrent files and queue them automatically. You can also set a download directory for each watch directory (rather than downloading to the default download directory).
-FILE /home/user/.rtorrent.rc
-
 ## A watch directory downloading to the default location
 schedule = watch_directory_3,5,300,load_start=/home/user/media/watch/*.torrent
  
@@ -35,10 +34,12 @@ schedule = tied_directory,1,30,start_tied=
 schedule = untied_directory,1,30,close_untied=
  
 ###Close torrents when diskspace is low.
-schedule = low_diskspace,5,60,close_low_diskspace=2000M`
+schedule = low_diskspace,5,60,close_low_diskspace=2000M
 ```
 
-### Several commands can be scheduled to run depending on two values, start and interval. The command in question is called every interval, beginning at start. The values can be seconds or a time format.
+### Several commands can be scheduled to run depending on two values, start and interval. 
+### The command in question is called every interval, beginning at start. 
+### The values can be seconds or a time format.
 
 ```
 # Execute command after 5 seconds and again every 5 minutes
@@ -52,7 +53,6 @@ default
 ## Ratio Handling
 
 You can control seed time by making it dependent on each torrent's ratio. Each torrent is seeded for a minimum of min.set percent. if a total of upload.set has been uploaded. If upload.set is not reached, it will seed a maximum of max.set percent. Read the wiki on the libtorrent site for different ratio groups.
-FILE /home/user/.rtorrent.rc
 
 ```
 # First, enable the default ratio group, which controls all loaded torrents. Set the limits for the group next.
@@ -68,13 +68,15 @@ Some trackers use SSL certificates, however most are not signed for various reas
 
 Add a certificate (if the domain was mytracker.net and the port was 443):
 ```
-root #openssl s_client -connect mytracker.net:443 </dev/null 2>/dev/null | sed -n '/BEGIN CERTIFICATE/,/END CERTIFICATE/p' >> /etc/ssl/certs/ca-certificates.crt
+openssl s_client -connect mytracker.net:443 </dev/null 2>/dev/null | sed -n '/BEGIN CERTIFICATE/,/END CERTIFICATE/p' >> /etc/ssl/certs/ca-certificates.crt
 ```
 
 You need to re-hash after adding a certificate:
->root #c_rehash
-
+````
+c_rehash
+```
 Try with curl:
->user $curl https://mytracker.net:443`
-
+```
+curl https://mytracker.net:443`
+```
 You should not get a warning regarding the self-signed certificate.
