@@ -66,6 +66,16 @@ To
 
 This basically removes all Auth lines from it. Note that you'll have to do this change twice in the same file, in sections `<VirtualHost *:80>` and `<VirtualHost *:443>`.
 
+Additionally, For "Secure Connection errors"
+```
+For Firefox - In the Location bar, type about:config and press Enter. The about:config "This might void your warranty!" warning page may appear.
+Click I'll be careful, I promise! to continue to the about:config page.
+Search: security.ssl.enable_ocsp_stapling in the search field
+Double-click on it to make it false
+Close the page, exit firefox and restart it. 
+Now, you should get an exception error page, accept it and rutorrent page will open.
+```
+
 ### 10. How do I update SABnzbd?
 SABnzbd is not installed from a package. I had a lot of problems with the "package" version of it, so I decided to install from sources. Check the installation script file `/etc/seedbox-from-scratch/installSABnzbd` and use it to install a newer version.
 
@@ -343,7 +353,7 @@ sudo chown :www-data /var/www/rutorrent/plugins
 
 ### 25. How do I change rTorrent connection ports so I can use more than one port?
 
-You should be able to do this via ruTorrent, but if it's not working you can simply teak your .rtorrent.tc file and restart rTorrent:
+You should be able to do this via ruTorrent, but if it's not working you can simply tweak your .rtorrent.tc file and restart rTorrent:
 ```
 nano /home/<username>/.rtorrent.rc
 ```
