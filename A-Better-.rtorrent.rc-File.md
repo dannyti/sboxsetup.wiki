@@ -2,12 +2,12 @@ The RTorrent configuration is stored in the user's ~/.rtorrent.rc.
 
 ## Basics
 
-These options are pretty straightforward:
-FILE /home/user/.rtorrent.rc
+>These options are pretty straightforward:
+>FILE /home/user/.rtorrent.rc
 
-`##Global upload and download rate in KiB. "0" for unlimited.
-download_rate = 0
-upload_rate = 75
+>#Global upload and download rate in KiB. "0" for unlimited.
+>download_rate = 0
+>upload_rate = 75
  
 ## Default directory to save the downloaded torrents.
 directory = /home/user/media/
