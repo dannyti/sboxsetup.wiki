@@ -4,25 +4,24 @@ Basics
 These options are pretty straightforward:
 FILE /home/user/.rtorrent.rc
 
-**Global upload and download rate in KiB. "0" for unlimited.**
-#download_rate = 0
+## Global upload and download rate in KiB. "0" for unlimited.
+download_rate = 0
 upload_rate = 75
  
-# Default directory to save the downloaded torrents.
+## Default directory to save the downloaded torrents.
 directory = /home/user/media/
  
-# Default session directory. When restarting rtorrent, the torrents from this directory will be restarted.
+## Default session directory. When restarting rtorrent, the torrents from this directory will be restarted.
 session = /home/wim/media/session
 
-Watching a Directory
-
-You can configure rTorrent to watch one or more directories for new torrent files and queue them automatically. You can also set a download directory for each watch directory (rather than downloading to the default download directory).
+## Watching a Directory
+## You can configure rTorrent to watch one or more directories for new torrent files and queue them automatically. You can also set a download directory for each watch directory (rather than downloading to the default download directory).
 FILE /home/user/.rtorrent.rc
 
-# A watch directory downloading to the default location
+## A watch directory downloading to the default location
 schedule = watch_directory_3,5,300,load_start=/home/user/media/watch/*.torrent
  
-# Watch directories with customized download directories
+## Watch directories with customized download directories
 schedule = watch_directory_1,5,60,"load_start=/home/user/media/watch_series/*.torrent,d.set_directory=/home/user/media/series"
 schedule = watch_directory_2,5,5,"load_start=/home/wim/media/watch_music/*.torrent,d.set_directory=/home/user/media/music"
 schedule = watch_directory_3,5,300,"load_start=/home/user/media/watch_movies/*.torrent,d.set_directory=/home/user/media/movies"
