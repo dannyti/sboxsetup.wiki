@@ -1,16 +1,16 @@
 ## Follow the following steps to setup Web-Access of Plex Media server
-<h2>Plex Home Media Web App Setup on Ubuntu 15.04</h2>
-<p>Let's open your web browser within your localhost network and open the Web Interface with your localhost IP and port 32400 and do following steps to configure it:</p>
+<h2>Plex Home Media Web App Setup</h2>
+<p>After you have installed Plex, open your web browser and point to http://webserver-IP:32400 and do following steps to configure it:</p>
 <blockquote><p>http://172.25.10.179:32400/web<br />
-http://localhost:32400/web</p></blockquote>
+</p></blockquote>
 <p><b>Step 1:Sign UP before Login </b><br />
-After you have access to the web interface of Plesk Media Server make sure to Sign Up and set your username email ID and Password to login as.</p>
+After you have access to the web interface of Plex Media Server make sure to Sign Up and set your username email ID and Password to login as.</p>
 <p><a href="http://t1.someimage.com/N8A3Eb9.jpg"><img class="aligncenter size-full wp-image-10929" src="http://t1.someimage.com/N8A3Eb9.jpg" alt="Plex Sign In" width="1073" height="603" /></a></p>
 <p><b>Step 2: Enter Your Pin to Secure Your Plex Media Home User </b></p>
 <p><a href="http://t1.someimage.com/PDNtuVz.jpg"><img class="aligncenter size-full wp-image-10932" src="http://t1.someimage.com/PDNtuVz.jpg" alt="Plex User Pin" width="608" height="354" /></a></p>
 <p>Now you have successfully configured your user under Plex Home Media.</p>
 <p><a href="http://t1.someimage.com/FXPuBVt.jpg"><img class="aligncenter size-full wp-image-10930" src="http://t1.someimage.com/FXPuBVt.jpg" alt="Welcome To Plex" width="1216" height="549" /></a></p>
-<h2>Opening Plex Web App on Devices Other than Localhost Server</h2>
+<h2>Opening Plex Web App from the internet</h2>
 <p>As we have seen in our Plex media home page that it indicates that "You do not have permissions to access this server". Its because of we are on a different network than the Server computer.</p>
 <p><a href="http://t1.someimage.com/kPsR27C.jpg"><img class="aligncenter size-full wp-image-10933" src="http://t1.someimage.com/kPsR27C.jpg" alt="Plex Server Permissions" width="1275" height="351" /></a></p>
 <p>Now we need to resolve this permissions issue so that we can have access to server on the devices other than the hosted server by doing following setup.</p>
