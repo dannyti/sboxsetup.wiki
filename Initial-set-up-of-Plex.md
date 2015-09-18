@@ -13,7 +13,7 @@ After you have access to the web interface of Plex Media Server make sure to Sig
 <p><a href="https://i.imgur.com/Wa4X4qI.png"><img class="aligncenter size-full wp-image-10930" src="https://i.imgur.com/Wa4X4qI.png" alt="Welcome To Plex" width="1216" height="549" /></a></p>
 <h2>Opening Plex Web App from the internet</h2>
 <p>As we have seen in our Plex media home page that it indicates that "You do not have permissions to access this server". Its because of we are on a different network than the Server computer.</p>
-<p><a href="http://t1.someimage.com/kPsR27C.jpg"><img class="aligncenter size-full wp-image-10933" src="http://t1.someimage.com/kPsR27C.jpg" alt="Plex Server Permissions" width="1275" height="351" /></a></p>
+<p><a href="https://i.imgur.com/hirv2I3.png"><img class="aligncenter size-full wp-image-10933" src="https://i.imgur.com/hirv2I3.png" alt="Plex Server Permissions" width="1275" height="351" /></a></p>
 <p>Now we need to resolve this permissions issue so that we can have access to server on the devices other than the hosted server by doing following setup.</p>
 <h2>Setup SSH Tunnel for Windows System to access Linux Server</h2>
 <p>First we need to set up a SSH tunnel so that we can access things as if they were local. This is only necessary for the initial setup.</p>
