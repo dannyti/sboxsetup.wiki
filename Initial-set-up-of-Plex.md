@@ -18,12 +18,12 @@ After you have access to the web interface of Plex Media Server make sure to Sig
 <h2>Setup SSH Tunnel for Windows System to access Linux Server</h2>
 <p>First we need to set up a SSH tunnel so that we can access things as if they were local. This is only necessary for the initial setup.</p>
 <p>If you are using Windows as your local system and server on Linux then we can setup SSH-Tunneling using Putty as shown and then connect the ssh to your server</p>
-<p><a href="http://t1.someimage.com/zZkuIGm.jpg"><img class="aligncenter size-full wp-image-10934" src="http://t1.someimage.com/zZkuIGm.jpg" alt="Plex SSH Tunnel" width="458" height="437" /></a></p>
+<p><a href="https://i.imgur.com/pN2vgJd.png"><img class="aligncenter size-full wp-image-10934" src="https://i.imgur.com/pN2vgJd.png" alt="Plex SSH Tunnel" width="458" height="437" /></a></p>
 <p><b>Once you have the SSH tunnel set up:</b></p>
 <p>Open your Web browser window and type following URL in the address bar.</p>
 <blockquote><p>http://localhost:8888/web</p></blockquote>
 <p>The browser will connect to the server and load the Plex Web App with same functionality as on local.<br />
 Agree to the terms of Services and start<br />
-<a href="http://t1.someimage.com/QzuhInu.jpg"><img class="aligncenter size-full wp-image-10935" src="http://t1.someimage.com/QzuhInu.jpg" alt="Agree to Plex term" width="1278" height="673" /></a></p>
+<a href="https://i.imgur.com/598irkB.png"><img class="aligncenter size-full wp-image-10935" src="https://i.imgur.com/598irkB.png" alt="Agree to Plex term" width="1278" height="673" /></a></p>
 <p>Now a Web-Accessible fully functional Plex Home Media Server is ready to add new media libraries, channels, playlists etc.</p>
-<p><a href="http://t1.someimage.com/D4Q2LI2.jpg"><img class="aligncenter size-full wp-image-10936" src="http://t1.someimage.com/D4Q2LI2.jpg" alt="PMS Settings" width="1214" height="683" /></a></p>
+<p><a href="https://i.imgur.com/tFfWYQ1.png"><img class="aligncenter size-full wp-image-10936" src="https://i.imgur.com/tFfWYQ1.png" alt="PMS Settings" width="1214" height="683" /></a></p>
