@@ -8,7 +8,7 @@ http:/Your-WebServer-IP:32400 and do following steps to configure it:</p>
 After you have access to the web interface of Plex Media Server make sure to Sign Up and set your username email ID and Password to login as.</p>
 <p><a href="https://i.imgur.com/xWZytzm.png"><img class="aligncenter size-full wp-image-10929" src="https://i.imgur.com/xWZytzm.png" alt="Plex Sign In" width="1073" height="603" /></a></p>
 <p><b>Step 2: Enter Your Pin to Secure Your Plex Media Home User </b></p>
-<p><a href="http://t1.someimage.com/PDNtuVz.jpg"><img class="aligncenter size-full wp-image-10932" src="http://t1.someimage.com/PDNtuVz.jpg" alt="Plex User Pin" width="608" height="354" /></a></p>
+<p><a href="https://i.imgur.com/QWn9H63.png"><img class="aligncenter size-full wp-image-10932" src="https://i.imgur.com/QWn9H63.png" alt="Plex User Pin" width="608" height="354" /></a></p>
 <p>Now you have successfully configured your user under Plex Home Media.</p>
 <p><a href="https://i.imgur.com/Wa4X4qI.png"><img class="aligncenter size-full wp-image-10930" src="https://i.imgur.com/Wa4X4qI.png" alt="Welcome To Plex" width="1216" height="549" /></a></p>
 <h2>Opening Plex Web App from the internet</h2>
