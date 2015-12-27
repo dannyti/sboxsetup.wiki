@@ -20,22 +20,16 @@ You might have different partitioning system. Edit file /var/www/rutorrent/conf/
 
 ### 6. How do I use my Server as a VPN Server?
 1.  Download and install an [OpenVPN Client](https://openvpn.net/index.php?option=com_content&id=357) 
-2.  Download VPN client configuration files from your server `(http://<server ip address>/rutorrent/vpn.zip)`
-3.  Open your VPN client and create a new connection using configuration files
+2.  Download VPN client configuration files from your server `(http://<server ip address>/rutorrent/YourClientName.zip)` ; A copy of YourClientName.ovpn is present under /home/USERNAME/ for future use.
+3.  Open your VPN client and create a new connection using configuration file
 
 ### 7. VPN is not working, is there something I can do?
-1.  Check if all needed files are present in your vpn.zip:
-ca.crt
-ca.key
-client1.crt
-client1.csr
-client1.key
-<server name or ip>.ovpn
-2.  If they are not, reinstall OpenVPN, and follow all steps carefully, executing:
+1.  Check if correct .ovpn is in use. 
+2.  If they are not, create another .ovpn file using different client name, and follow all steps carefully, executing:
 ```
 installOpenVPN
 ```
-3.  Download VPN client files again and check if all files are present.
+3.  Download VPN client file again.
 4.  If you are trying this inside an OpenVZ container then make sure host's `tun` device is accessible by the container (see [VPN via the TUN/TAP device](https://openvz.org/VPN_via_the_TUN/TAP_device)).
 5.  If you can connect to VPN but cannot access Internet then there is most probably a problem with the iptables rules. Try enabling all necessary iptables modules and reinstalling OpenVPN via the script (see [Enabling Iptables Modules for a VPS](http://www.webhostrepo.com/blog/enable-iptables-modules-for-a-vps) if you are running this inside a virtualized environment)
 
