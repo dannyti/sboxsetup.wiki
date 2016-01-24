@@ -139,7 +139,7 @@ You can run this script on Debian based distributions, here is a list of some te
 
 <table border="1px" cellpadding="5">
     <tr>
-        <td><b>Debian 6.x</b></td>
+        <td>Debian 6.x</td>
         <td>YES</td>
         <td>/td>
     </tr>
@@ -189,7 +189,7 @@ You can run this script on Debian based distributions, here is a list of some te
         <td></td>
     </tr>
     <tr>
-        <td>Ubuntu 15.04</td>
+        <td>Ubuntu 15.XX</td>
         <td>YES</td>
         <td></td>
     </tr>
@@ -216,7 +216,7 @@ b) **rTorrent port is not configured as it should**. In this case you can try tw
 **FIRST METHOD**
 
 1. Find the value for your **scgi** port at:
-`http://xxxxxxxxx.kimsufi.com/SBinfo.txt`
+`https://SERVER-IP/SBinfo.txt`
 
 2. Edit this config.php using nano:
 ```
@@ -357,7 +357,7 @@ port_range = 51103-51103
 ```
 Then you just have to restart rTorrent:
 ```
-/home/<username>/restartSeedbox
+restartSeedbox
 ```
 
 ### 26. How do I add or remove root access (sudo) to my users?
