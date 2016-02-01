@@ -5,3 +5,5 @@ Welcome to the sboxsetup wiki!
 [A Better .rtorrent.rc File](https://github.com/dannyti/sboxsetup/wiki/A-Better-.rtorrent.rc-File)
 
 [Setup Plex Media Server](https://github.com/dannyti/sboxsetup/wiki/Initial-set-up-of-Plex-Media-Server)
+
+To get best out of Server with 1Gbps+ speeds ? Read [HERE.](https://fasterdata.es.net/host-tuning/linux/)
