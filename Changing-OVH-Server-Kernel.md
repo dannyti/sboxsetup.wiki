@@ -7,7 +7,7 @@ Code:
 
 > grub-mkconfig (GRUB) 1.99~rc1-13ubuntu3
 
-Step 2: **install a kernel**
+Step 2: **Install a kernel**
 
 First make sure you have the most recent data from the repositories:
 Code:
@@ -40,8 +40,8 @@ The kernels that do not have a specific version, such as linux-image-generic, ar
 The "generic" kernels are best suitable for desktop systems, "servers" for, well, servers, and so on.
 
 Once you have decided on a kernel, install it with:
-Code:
-**Always go for the latest kernel !!**
+
+Code: **Always go for the latest kernel !!**
 
 > apt-get install linux-image-[your selection]
 
