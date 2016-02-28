@@ -41,6 +41,7 @@ The "generic" kernels are best suitable for desktop systems, "servers" for, well
 
 Once you have decided on a kernel, install it with:
 Code:
+**Always go for the latest kernel !!**
 
 > apt-get install linux-image-[your selection]
 
