@@ -4,7 +4,8 @@ Most newer servers from OVH do, as do all VPS/Cloud installations. You can have 
 Code:
 
 `update-grub -v`
-grub-mkconfig (GRUB) 1.99~rc1-13ubuntu3
+
+> grub-mkconfig (GRUB) 1.99~rc1-13ubuntu3
 
 Step 2: install a kernel
 
