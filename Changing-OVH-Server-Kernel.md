@@ -1,28 +1,28 @@
-Step 1: ensure your server has the GRUB-2 boot loader.
+Step 1: **Ensure your server has the GRUB-2 boot loader.**
 
 Most newer servers from OVH do, as do all VPS/Cloud installations. You can have a quick look to see if the file /etc/default/grub exists, or whether this command give a valid output:
 Code:
 
-`update-grub -v`
+> update-grub -v
 
 > grub-mkconfig (GRUB) 1.99~rc1-13ubuntu3
 
-Step 2: install a kernel
+Step 2: **install a kernel**
 
 First make sure you have the most recent data from the repositories:
 Code:
 
-apt-get update
+> apt-get update
 
 And check what kernels are available to you with:
 Code:
 
-apt-cache search linux-image
+> apt-cache search linux-image
 
 An example output:
 Code:
 
-# apt-cache search linux-image
+> apt-cache search linux-image
 linux-image-2.6.38-8-generic - Linux kernel image for version 2.6.38 on x86/x86_64
 linux-image-2.6.38-8-generic-pae - Linux kernel image for version 2.6.38 on x86
 linux-image-2.6.38-8-virtual - Linux kernel image for version 2.6.38 on x86/x86_64
@@ -41,17 +41,19 @@ The "generic" kernels are best suitable for desktop systems, "servers" for, well
 Once you have decided on a kernel, install it with:
 Code:
 
-apt-get install linux-image-[your selection]
+> apt-get install linux-image-[your selection]
 
-Step 3: Load a kernel
+Step 3: **Load a kernel**
 
-Debian and Ubuntu should already have issued a update-grub command when it installed the kernel you've selected in step 2. But it will not yet be loaded, reason being is that you don't see the "boot screen" of the server (except in vKVM mode or the ipKVM option) and so can't make a selection during boot time.
+Debian and Ubuntu should already have issued a update-grub command when it installed the kernel you've selected in step 
+
+2. But it will not yet be loaded, reason being is that you don't see the "boot screen" of the server (except in vKVM mode or the ipKVM option) and so can't make a selection during boot time.
 
 First determine the order the kernels are listed by GRUB, which can easily be done with fgrep or cat | grep:
 
 Code:
 
-# fgrep menuentry /boot/grub/grub.cfg 
+> fgrep menuentry /boot/grub/grub.cfg 
 menuentry "Ubuntu 10.10, OVH kernel 2.6.38.2-xxxx-grs-ipv6-64" {
 menuentry 'Ubuntu, with Linux 2.6.38-8-server' --class ubuntu --class gnu-linux --class gnu --class os {
 menuentry 'Ubuntu, with Linux 2.6.38-8-server (recovery mode)' --class ubuntu --class gnu-linux --class gnu --class os {
@@ -63,11 +65,11 @@ Now you need to edit the file /etc/default/grub and change the the GRUB_DEFAULT=
 So using the previous sample output, we want to load "Ubuntu, with Linux 2.6.38-8-server", and therefore need to change the zero (0) to a one (1) in /etc/default/grub:
 Code:
 
-GRUB_DEFAULT=1
+> GRUB_DEFAULT=1
 
 Now re-update the GRUB configuration (and this is important) with:
 Code:
 
-update-grub
+> update-grub
 
-Now reboot your server and cross your fingers. Once the server is back up, you can verify the correct kernel has loaded with uname, ie:
+Now **reboot** your server and cross your fingers. Once the server is back up, you can verify the correct kernel has loaded with uname, ie:
