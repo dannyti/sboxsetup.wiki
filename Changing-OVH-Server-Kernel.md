@@ -23,6 +23,7 @@ An example output:
 Code:
 
 > apt-cache search linux-image
+
 linux-image-2.6.38-8-generic - Linux kernel image for version 2.6.38 on x86/x86_64
 linux-image-2.6.38-8-generic-pae - Linux kernel image for version 2.6.38 on x86
 linux-image-2.6.38-8-virtual - Linux kernel image for version 2.6.38 on x86/x86_64
@@ -54,6 +55,7 @@ First determine the order the kernels are listed by GRUB, which can easily be do
 Code:
 
 > fgrep menuentry /boot/grub/grub.cfg 
+
 menuentry "Ubuntu 10.10, OVH kernel 2.6.38.2-xxxx-grs-ipv6-64" {
 menuentry 'Ubuntu, with Linux 2.6.38-8-server' --class ubuntu --class gnu-linux --class gnu --class os {
 menuentry 'Ubuntu, with Linux 2.6.38-8-server (recovery mode)' --class ubuntu --class gnu-linux --class gnu --class os {
