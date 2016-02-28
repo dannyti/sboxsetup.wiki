@@ -3,7 +3,7 @@ Step 1: ensure your server has the GRUB-2 boot loader.
 Most newer servers from OVH do, as do all VPS/Cloud installations. You can have a quick look to see if the file /etc/default/grub exists, or whether this command give a valid output:
 Code:
 
-# update-grub -v
+`update-grub -v`
 grub-mkconfig (GRUB) 1.99~rc1-13ubuntu3
 
 Step 2: install a kernel
