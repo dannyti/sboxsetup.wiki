@@ -193,6 +193,11 @@ You can run this script on Debian based distributions, here is a list of some te
         <td>YES</td>
         <td></td>
     </tr>
+    <tr>
+        <td>Ubuntu 16.04</td>
+        <td>YES</td>
+        <td></td>
+    </tr>
 </table>
 
 ### 18. ruTorrent interface is giving me this error "No connection to rTorrent. Check if it is really running. Check $scgi_port and $scgi_host settings in config.php and scgi_port in rTorrent configuration file.", what can I do to solve it?
