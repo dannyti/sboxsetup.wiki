@@ -387,14 +387,14 @@ sudo delgroup <username> admin
 
 ### 27. Batch Thumbnail : Movie Thumbnailer and Video Contact Sheet
 Both the packages are installed; They will make Thumbnails for all the video files within a Folder. 
-#Video Contact Sheet#
+#### Video Contact Sheet
 Look up ~/.bashrc for aliases of Video Contact Sheet. Jpeg thumbnails will be saved in ~/movieinfo.
-
+cd to folder of Video files and run:
 `vcsd5` -Thumbnails at 5 minute duration , 
 
 `vcsd10` -Thumbnails at 10 minute duration , 
 
 `vcsd15` -Thumbnails at 15 minute duration
 
-#MTN#
+#### MTN
 If you like MTN: cd to Folder of video files and run `mtn.sh` ; All thumbnails will be generated within this folder.
