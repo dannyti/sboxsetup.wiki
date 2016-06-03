@@ -385,9 +385,16 @@ sudo delgroup <username> admin
 **BE CAREFUL**, if you remove everybody from sudoers, you'll loose access to your root account, that's why I think you may **NEVER** execute any of those commands on your main account.
 
 
-### 26. Batch Thumbnailing : Movie Thumbnailer and Video Contact Sheet
+### 27. Batch Thumbnail : Movie Thumbnailer and Video Contact Sheet
 Both the packages are installed; They will make Thumbnails for all the video files within a Folder. 
+#Video Contact Sheet#
 Look up ~/.bashrc for aliases of Video Contact Sheet. Jpeg thumbnails will be saved in ~/movieinfo.
-vcsd5 -Thumbnails at 5 minute duration , vcsd10 -Thumbnails at 10 minute duration, vcsd15 -Thumbnails at 15 minute duration
 
+`vcsd5` -Thumbnails at 5 minute duration , 
+
+`vcsd10` -Thumbnails at 10 minute duration , 
+
+`vcsd15` -Thumbnails at 15 minute duration
+
+#MTN#
 If you like MTN: cd to Folder of video files and run `mtn.sh` ; All thumbnails will be generated within this folder.
